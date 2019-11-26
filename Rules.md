@@ -1,5 +1,3 @@
-# Rules
-
 Below is a list of supported Ivory rules.
 
 ## Message Content Filter (message_content)
